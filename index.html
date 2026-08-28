@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-vi="Trang Chủ - Vườn Quốc Gia Tràm Chim" data-en="Home - Tram Chim National Park">Trang Chủ - Vườn Quốc Gia Tràm Chim</title>
+    <link rel="icon" type="image/jpeg" href="image/logotramchim.jpg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="lang-switcher">
+        <button id="btn-vi" onclick="switchLanguage('vi')" class="active">Tiếng Việt</button>
+        <button id="btn-en" onclick="switchLanguage('en')">English</button>
+    </div>
+
+    <header>
+        <div class="header-logo-title">
+            <div class="logo">
+                <img src="image/logotramchim.jpg" alt="Logo Tràm Chim" style="width: 150%; height: 150%; object-fit: cover;">
+            </div>
+            <div>
+                <h1 data-vi="KHU DU LỊCH TRÀM CHIM" data-en="Tram Chim National Park">KHU DU LỊCH TRÀM CHIM</h1>
+                <p class="slogan" data-vi="&quot;Về Tràm Chim - Hòa mình cùng thiên nhiên sông nước Đồng Tháp&quot;" data-en="&quot;Welcome to Tram Chim - Immerse yourself in Dong Thap nature&quot;">"Về Tràm Chim - Hòa mình cùng thiên nhiên sông nước Đồng Tháp"</p>
+            </div>
+        </div>
+        <div class="header-banner">
+            <img src="image/postertramchim.jpg" alt="Poster tràm chim">
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active" data-vi="Trang Chủ" data-en="Home">Trang Chủ</a></li>
+            <li><a href="html/gioithieu.html" data-vi="Giới Thiệu" data-en="About Us">Giới Thiệu</a></li>
+            <li><a href="html/diemthamquan.html" data-vi="Điểm Tham Quan" data-en="Attractions">Điểm Tham Quan</a></li>
+            <li><a href="html/dichvu.html" data-vi="Dịch Vụ & Tiện Ích" data-en="Services">Dịch Vụ & Tiện Ích</a></li>
+            <li><a href="html/tintuc.html" data-vi="Tin Tức" data-en="News">Tin Tức</a></li>
+            <li><a href="html/thuvien.html" data-vi="Thư Viện Media" data-en="Gallery">Thư Viện Media</a></li>
+            <li><a href="html/lienhe.html" data-vi="Liên Hệ" data-en="Contact">Liên Hệ</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section class="hero-section">
+            <div class="hero-content">
+                <h2 data-vi="Tràm Chim - Khám phá vương quốc chim trời giữa lòng Đồng Tháp Mười" data-en="Tram Chim - Discover the kingdom of birds in the heart of Dong Thap Muoi">Tràm Chim - Khám phá vương quốc chim trời giữa lòng Đồng Tháp Mười</h2>
+                <p data-vi="Hành trình về với thiên nhiên ngập nước hoang sơ, chiêm ngưỡng những cánh rừng tràm bạt ngàn và đàn chim bay lượn ngợp trời." data-en="A journey back to pristine wetland nature, admiring vast cajeput forests and flocks of birds flying across the sky.">Hành trình về với thiên nhiên ngập nước hoang sơ, chiêm ngưỡng những cánh rừng tràm bạt ngàn và đàn chim bay lượn ngợp trời.</p>
+            </div>
+            
+            <div class="quick-booking-bar" style="background: rgba(11, 219, 81, 0.7); padding: 20px; margin: 20px auto; max-width: 950px; border-radius: 8px; color: white;">
+                <form action="#" method="GET" style="display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; align-items: center;">
+                    <div>
+                        <label style="display: block; font-size: 12px; margin-bottom: 3px;" data-vi="Lịch trình:" data-en="Itinerary:">Lịch trình:</label>
+                        <select name="itinerary" style="padding: 8px; border-radius: 4px;">
+                            <option value="1day" data-vi="Đi trong ngày" data-en="1 Day Trip">Đi trong ngày</option>
+                            <option value="2d1n" data-vi="2 Ngày 1 Đêm" data-en="2 Days 1 Night">2 Ngày 1 Đêm</option>
+                            <option value="3d2n" data-vi="3 Ngày 2 Đêm (Trải nghiệm sâu)" data-en="3 Days 2 Nights (Deep Eco)">3 Ngày 2 Đêm (Trải nghiệm sâu)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 12px; margin-bottom: 3px;" data-vi="Loại phương tiện:" data-en="Transport:">Loại phương tiện:</label>
+                        <select name="transport" style="padding: 8px; border-radius: 4px;">
+                            <option value="tacrang" data-vi="Tắc ráng / Xuồng máy" data-en="Motorboat / Tac Rang">Tắc ráng / Xuồng máy</option>
+                            <option value="tacrang" data-vi="Tắc ráng / Xuồng kéo" data-en="Towed boat">Xuồng kéo</option>
+                            <option value="xuongcheo" data-vi="Xuồng chèo tay sinh thái" data-en="Eco Rowboat">Xuồng chèo tay sinh thái</option>
+                            <option value="VIP" data-vi="Tàu du lịch VIP khép kín" data-en="VIP Closed Cruise">Tàu du lịch VIP khép kín</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 12px; margin-bottom: 3px;" data-vi="Khung giờ khởi hành:" data-en="Time Slot:">Khung giờ:</label>
+                        <select name="timeslot" style="padding: 8px; border-radius: 4px;">
+                            <option value="morning" data-vi="Buổi sáng (05:30 - Ngắm bình minh)" data-en="Morning (07:00 AM)">Buổi sáng (05:30 - Ngắm bình minh)</option>
+                            <option value="morning" data-vi="Buổi sáng (07:00 - Săn sếu/chim)" data-en="Morning (07:00 AM)">Buổi sáng (07:00 - Săn sếu/chim)</option>
+                            <option value="afternoon" data-vi="Buổi chiều (14:00 - Ngắm hoàng hôn)" data-en="Afternoon (02:00 PM)">Buổi chiều (14:00 - Ngắm hoàng hôn)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 12px; margin-bottom: 3px;" data-vi="Số lượng khách:" data-en="Guests:">Số lượng khách:</label>
+                        <select name="guests" style="padding: 8px; border-radius: 4px;">
+                            <option value="1">1 Khách (Khách lẻ)</option>
+                            <option value="2">2 - 4 Khách (Nhóm nhỏ/Gia đình)</option>
+                            <option value="5">5 - 10 Khách (Nhóm lớn)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; font-size: 12px; margin-bottom: 3px;" data-vi="Ngày khởi hành:" data-en="Departure Date:">Ngày đi:</label>
+                        <input type="date" name="date" style="padding: 7px; border-radius: 4px;">
+                    </div>
+                    <div style="align-self: flex-end;">
+                        <button type="submit" style="padding: 9px 22px; background-color: #27ae60; color: white; border: none; border-radius: 4px; font-weight: bold; cursor: pointer;" data-vi="Đặt tour/vé ngay" data-en="Book Tour Now">Đặt tour/vé ngay</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="welcome-section">
+            <h2 data-vi="Về Vườn Quốc Gia Tràm Chim" data-en="About Tram Chim National Park">Về Vườn Quốc Gia Tràm Chim</h2>
+            <p data-vi="Vườn quốc gia Tràm Chim là khu Ramsar quan trọng của thế giới, biểu tượng sinh thái quý giá của vùng Đồng Tháp Mười, nơi lưu giữ trọn vẹn nét đẹp hoang sơ của đất ngập nước phương Nam." data-en="Tram Chim National Park is an internationally important Ramsar site and a precious ecological symbol of the Dong Thap Muoi region, preserving the pristine beauty of southern wetlands.">Vườn quốc gia Tràm Chim là khu Ramsar quan trọng của thế giới, biểu tượng sinh thái quý giá của vùng Đồng Tháp Mười, nơi lưu giữ trọn vẹn nét đẹp hoang sơ của đất ngập nước phương Nam.</p>
+            
+            <div class="counters-grid" style="display: flex; justify-content: space-around; margin: 30px 0; text-align: center; flex-wrap: wrap; gap: 20px;">
+                <div class="counter-box" style="padding: 20px; background: #e8f5e9; border-radius: 8px; flex: 1; min-width: 200px;">
+                    <h3 style="color: #2e7d32; font-size: 28px;">7.300+</h3>
+                    <p data-vi="Hécta diện tích sinh thái" data-en="Hectares of ecological area">Hécta diện tích sinh thái</p>
+                </div>
+                <div class="counter-box" style="padding: 20px; background: #e8f5e9; border-radius: 8px; flex: 1; min-width: 200px;">
+                    <h3 style="color: #2e7d32; font-size: 28px;">230+</h3>
+                    <p data-vi="Loài chim quý hiếm" data-en="Rare bird species">Loài chim quý hiếm</p>
+                </div>
+                <div class="counter-box" style="padding: 20px; background: #e8f5e9; border-radius: 8px; flex: 1; min-width: 200px;">
+                    <h3 style="color: #2e7d32; font-size: 28px;">Sếu Đầu Đỏ</h3>
+                    <p data-vi="Biểu tượng tự hào" data-en="Symbol of pride">Biểu tượng tự hào (Red-crowned crane)</p>
+                </div>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <img src="image/Danchim.jpg" alt="Đàn chim">
+                    <h3 data-vi="Động Thực Vật Phong Phú" data-en="Rich Flora & Fauna">Động Thực Vật Phong Phú</h3>
+                    <p data-vi="Hơn 230 loài chim, hàng trăm loài thực vật thủy sinh cùng hệ sinh thái đặc trưng vùng Đồng Tháp Mười." data-en="Over 230 bird species, hundreds of aquatic plants, and a unique ecosystem of the Dong Thap Muoi region.">Hơn 230 loài chim, hàng trăm loài thực vật thủy sinh cùng hệ sinh thái đặc trưng vùng Đồng Tháp Mười.</p>
+                    <a href="html/gioithieu.html" class="btn-detail" data-vi="Xem Giới Thiệu" data-en="View About">Xem Giới Thiệu</a>
+                </div>
+                <div class="feature-card">
+                    <img src="image/choque.jpg" alt="Chợ quê">
+                    <h3 data-vi="Điểm Tham Quan Hấp Dẫn" data-en="Attractions">Điểm Tham Quan Hấp Dẫn</h3>
+                    <p data-vi="Trải nghiệm đi xuồng vỏ lãi, ngắm bình minh trên đài quan sát và chèo thuyền giữa rừng tràm xanh ngát." data-en="Experience motorboat rides, watch the sunrise from observation towers, and paddle through green cajeput forests.">Trải nghiệm đi xuồng vỏ lãi, ngắm bình minh trên đài quan sát và chèo thuyền giữa rừng tràm xanh ngát.</p>
+                    <a href="html/diemthamquan.html" class="btn-detail" data-vi="Khám Phá Ngay" data-en="Explore Now">Khám Phá Ngay</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="experiences-section" style="padding: 40px 20px; background: #f9f9f9;">
+            <h2 style="text-align: center; margin-bottom: 30px;" data-vi="Trải Nghiệm Đặc Sắc Không Thể Bỏ Lỡ" data-en="Signature Experiences Not to Be Missed">Trải Nghiệm Đặc Sắc Không Thể Bỏ Lỡ</h2>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 900px; margin: 0 auto;">
+                <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                    <h3 style="color: #27ae60; font-size: 18px; margin-bottom: 8px;" data-vi="Đi tắc ráng/xuồng chèo xuyên rừng tràm" data-en="Motorboat/Rowboat through Cajeput Forest">Đi tắc ráng/xuồng chèo xuyên rừng tràm</h3>
+                    <p data-vi="Lướt trên mặt nước phẳng lặng, ngắm sen hồng, súng hồng và hàng ngàn chú chim làm tổ." data-en="Glide over calm waters, admire pink lotuses, water lilies, and thousands of nesting birds.">Lướt trên mặt nước phẳng lặng, ngắm sen hồng, súng hồng và hàng ngàn chú chim làm tổ.</p>
+                </div>
+                <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                    <h3 style="color: #27ae60; font-size: 18px; margin-bottom: 8px;" data-vi="Săn ảnh Sếu đầu đỏ (Mùa khô)" data-en="Red-Crowned Crane Photography (Dry Season)">Săn ảnh Sếu đầu đỏ (Mùa khô)</h3>
+                    <p data-vi="Trải nghiệm ngắm vũ điệu của loài sếu cao nhất thế giới tại các đài quan sát chuyên dụng." data-en="Experience the dance of the world's tallest flying bird at specialized observation towers.">Trải nghiệm ngắm vũ điệu của loài sếu cao nhất thế giới tại các đài quan sát chuyên dụng.</p>
+                </div>
+                <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                    <h3 style="color: #27ae60; font-size: 18px; margin-bottom: 8px;" data-vi="Trải nghiệm Mùa nước nổi" data-en="Floating Season Experience">Trải nghiệm Mùa nước nổi</h3>
+                    <p data-vi="Chèo xuồng qua các cánh đồng lúa trời, ngắm thảm thực vật ngập nước vô cùng phong phú." data-en="Paddle through wild rice fields and admire the extremely rich aquatic vegetation.">Chèo xuồng qua các cánh đồng lúa trời, ngắm thảm thực vật ngập nước vô cùng phong phú.</p>
+                </div>
+                <div style="background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+                    <h3 style="color: #27ae60; font-size: 18px; margin-bottom: 8px;" data-vi="Thưởng thức ẩm thực Đồng Tháp" data-en="Enjoy Dong Thap Cuisine">Thưởng thức ẩm thực Đồng Tháp</h3>
+                    <p data-vi="Thưởng thức cá lóc nướng trui, lẩu cá linh bông điên điển, cơm gói lá sen giữa thiên nhiên." data-en="Enjoy grilled snakehead fish, sesbania hotpot, and lotus leaf-wrapped rice in nature.">Thưởng thức cá lóc nướng trui, lẩu cá linh bông điên điển, cơm gói lá sen giữa thiên nhiên.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="routes-section" style="padding: 40px 20px;">
+            <h2 style="text-align: center; margin-bottom: 20px;" data-vi="Tuyến Tham Quan Sinh Thái Chính" data-en="Main Eco-Tour Routes">Tuyến Tham Quan Sinh Thái Chính</h2>
+            <div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+                <div style="border-left: 4px solid #27ae60; padding: 15px; background: #fdfdfd; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <h4 data-vi="Tuyến khám phá chiều sâu sinh thái (Thời lượng: 3 tiếng)" data-en="Ecological Depth Exploration Route (Duration: 3 hours)">Tuyến khám phá chiều sâu sinh thái (Thời lượng: 3 tiếng)</h4>
+                    <p data-vi="Khám phá trọn vẹn cảnh quan ngập nước, các phân khu bảo vệ nghiêm ngặt và hệ động thực vật phong phú." data-en="Fully explore the wetland landscape, strict protection zones, and rich flora and fauna.">Khám phá trọn vẹn cảnh quan ngập nước, các phân khu bảo vệ nghiêm ngặt và hệ động thực vật phong phú.</p>
+                    <a href="html/diemthamquan.html" style="color: #27ae60; font-weight: bold; text-decoration: none;" data-vi="Xem chi tiết bản đồ tuyến &rarr;" data-en="View route map detail &rarr;">Xem chi tiết bản đồ tuyến &rarr;</a>
+                </div>
+                <div style="border-left: 4px solid #27ae60; padding: 15px; background: #fdfdfd; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
+                    <h4 data-vi="Tuyến xem chim sinh sản mùa nước nổi" data-en="Nesting Bird Watching Route in Floating Season">Tuyến xem chim sinh sản mùa nước nổi</h4>
+                    <p data-vi="Mục sở thị các trạm quan sát chim nước làm tổ tập trung lớn nhất tại Vườn Quốc Gia." data-en="Witness the largest concentrated waterbird nesting observation stations in the National Park.">Mục sở thị các trạm quan sát chim nước làm tổ tập trung lớn nhất tại Vườn Quốc Gia.</p>
+                    <a href="html/diemthamquan.html" style="color: #27ae60; font-weight: bold; text-decoration: none;" data-vi="Xem chi tiết bản đồ tuyến &rarr;" data-en="View route map detail &rarr;">Xem chi tiết bản đồ tuyến &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-section" style="padding: 40px 20px; background: #f2f9f4;">
+            <h2 style="text-align: center; margin-bottom: 25px;" data-vi="Cẩm Nang & Tin Tức Mùa Vụ" data-en="Seasonal Guide & News">Cẩm Nang & Tin Tức Mùa Vụ</h2>
+            <ul style="max-width: 800px; margin: 0 auto; list-style-type: none; padding: 0; display: flex; flex-direction: column; gap: 12px;">
+                <li style="background: #fff; padding: 12px 20px; border-radius: 6px;"><a href="html/tintuc.html" style="text-decoration: none; color: #333; font-weight: 500;" data-vi="📍 Mùa nước nổi Tràm Chim bắt đầu từ tháng mấy?" data-en="📍 When does Tram Chim's floating season start?">📍 Mùa nước nổi Tràm Chim bắt đầu từ tháng mấy?</a></li>
+                <li style="background: #fff; padding: 12px 20px; border-radius: 6px;"><a href="html/tintuc.html" style="text-decoration: none; color: #333; font-weight: 500;" data-vi="📍 Kinh nghiệm săn ảnh mùa sếu về trọn vẹn nhất" data-en="📍 Experience for capturing the complete arrival season of cranes">📍 Kinh nghiệm săn ảnh mùa sếu về trọn vẹn nhất</a></li>
+                <li style="background: #fff; padding: 12px 20px; border-radius: 6px;"><a href="html/tintuc.html" style="text-decoration: none; color: #333; font-weight: 500;" data-vi="📍 Quy định bảo vệ môi trường khi tham quan Vườn quốc gia" data-en="📍 Environmental protection regulations when visiting the National Park">📍 Quy định bảo vệ môi trường khi tham quan Vườn quốc gia</a></li>
+            </ul>
+        </section>
+
+        <section class="gallery-preview" style="padding: 40px 20px; text-align: center;">
+            <h2 style="margin-bottom: 20px;" data-vi="Thư Viện Khoảnh Khắc Tràm Chim (#TramChimDongThap)" data-en="Tram Chim Moment Gallery (TramChimDongThap)">Thư Viện Khoảnh Khắc Tràm Chim (TramChimDongThap)</h2>
+            <p style="margin-bottom: 20px; color: #666;" data-vi="Những khung hình check-in thực tế tuyệt đẹp từ du khách gần xa." data-en="Stunning real check-in frames from visitors near and far.">Những khung hình check-in thực tế tuyệt đẹp từ du khách gần xa.</p>
+            <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; max-width: 1000px; margin: 0 auto;">
+                <img src="image/Hoanghon.jpg" alt="Hoàng hôn" style="width: 280px; height: 180px; object-fit: cover; border-radius: 6px;">
+                <img src="image/Danchim.jpg" alt="Cảnh quan chim cò" style="width: 280px; height: 180px; object-fit: cover; border-radius: 6px;">
+                <img src="image/Vuonquocgiatramchim.jpg" alt="Vườn quốc gia tràm chim" style="width: 280px; height: 180px; object-fit: cover; border-radius: 6px;">
+            </div>
+            <div style="margin-top: 20px;">
+                <a href="html/thuvien.html" style="padding: 10px 20px; background: #27ae60; color: #fff; text-decoration: none; border-radius: 4px;" data-vi="Xem thêm thư viện ảnh" data-en="View more gallery">Xem thêm thư viện ảnh</a>
+            </div>
+        </section>
+
+        <section class="testimonials-section" style="padding: 40px 20px; background: #fafafa; text-align: center;">
+            <h2 style="margin-bottom: 20px;" data-vi="Cảm Nhận Từ Du Khách & Chuyên Gia" data-en="Reviews From Visitors & Experts">Cảm Nhận Từ Du Khách & Chuyên Gia</h2>
+            <blockquote style="max-width: 700px; margin: 0 auto; font-style: italic; color: #555; font-size: 16px; line-height: 1.6;">
+                <p data-vi="&quot;Tràm Chim mang lại cho tôi cảm giác bình yên tuyệt đối. Đi xuồng xuyên rừng tràm vào sáng sớm là trải nghiệm không thể nào quên khi đến Đồng Tháp!&quot;" data-en="&quot;Tram Chim brings me an absolute sense of peace. Taking a boat through the cajeput forest early in the morning is an unforgettable experience when visiting Dong Thap!&quot;">"Tràm Chim mang lại cho tôi cảm giác bình yên tuyệt đối. Đi xuồng xuyên rừng tràm vào sáng sớm là trải nghiệm không thể nào quên khi đến Đồng Tháp!"</p>
+                <footer style="margin-top: 10px; font-weight: bold; color: #27ae60;">— Nguyễn Minh Anh (Travel Blogger)</footer>
+            </blockquote>
+        </section>
+    </main>
+
+    <footer>
+        <div style="max-width: 600px; margin: 0 auto;">
+            <div style="margin-bottom: 15px;">
+                <div style="width: 100px; height: 100px; margin: 0 auto; border-radius: 50%; overflow: hidden; border: 3px solid #2e7d32; background: #2e7d32; display: flex; align-items: center; justify-content: center;">
+                    <img src="image/logotramchim.jpg" alt="Logo Tràm Chim" style="width: 150%; height: 150%; object-fit: cover;">
+                </div>
+            </div>
+            <div class="footer-info">
+                <h3 style="color: #2e7d32; font-size: 20px; font-weight: bold; margin-bottom: 10px;">KHU DU LỊCH SINH THÁI TRÀM CHIM</h3>
+                <p style="color: #111111; font-size: 16px; margin: 5px 0;">Địa chỉ: Tam Nông, Đồng Tháp</p>
+                <p style="color: #111111; font-size: 16px; margin: 5px 0;">Điện thoại: 0277.3 860 123</p>
+                <p style="color: #111111; font-size: 16px; margin: 5px 0;">Email: dulichtramchim@example.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
